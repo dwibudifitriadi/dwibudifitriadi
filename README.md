@@ -1,31 +1,5 @@
 <h1 align="center">DWI BUDI FITRI ADI</h1>
 
-<p align="center">
-	<b>BRUTALIST DEV PROFILE</b><br/>
-	FULL-STACK ENGINEER | MOBILE + WEB BUILDER | CONTINUOUS LEARNER
-</p>
-
----
-
-## [ SYSTEM: ABOUT ]
-
-Saya berfokus pada pengembangan software yang scalable dan usable, dari ide mentah sampai produk siap pakai.
-Misi saya sederhana: bangun solusi yang cepat, kokoh, dan relevan untuk masalah nyata.
-
-## [ HIGHLIGHTS ]
-
-- Experience: 2+ years in software development and teaching.
-- Core Focus: Full-stack development, app scalability, practical architecture.
-- Language: Indonesian (Native), English (Professional).
-
-## [ BUILD LOG ]
-
-1. Advanced architecture experiments for scalable apps.
-2. Open-source collaboration and continuous iteration.
-3. Product and UX-oriented implementation mindset.
-
----
-
 ## [ STACK BOARD ]
 
 ### Native Programming Language
